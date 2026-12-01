@@ -1,0 +1,66 @@
+# netsys.mplstyle: IEEE networking / mobile-systems plots (serif, printed-size fonts).
+# Use with figure sizes in inches at the printed width (IEEE column 3.5 in, text 7.16 in).
+
+font.family         : serif
+font.serif          : Times New Roman, TeX Gyre Termes, Nimbus Roman, Nimbus Roman No9 L, Liberation Serif, STIXGeneral, DejaVu Serif
+mathtext.fontset    : stix
+font.size           : 8
+axes.labelsize      : 8
+axes.titlesize      : 8
+xtick.labelsize     : 7.5
+ytick.labelsize     : 7.5
+legend.fontsize     : 7
+
+axes.linewidth      : 0.6
+axes.edgecolor      : black
+axes.labelcolor     : black
+axes.spines.top     : True
+axes.spines.right   : True
+axes.grid           : False
+axes.axisbelow      : True
+axes.prop_cycle     : cycler('color', ['C0392B', '1F3A5F', '4A7BB7', '7F7F7F', '2E8B57', 'B8860B', '6A3D9A', '8C564B'])
+
+grid.color          : D9D9D9
+grid.linewidth      : 0.4
+grid.linestyle      : -
+
+xtick.direction     : in
+ytick.direction     : in
+xtick.top           : False
+ytick.right         : False
+xtick.major.size    : 3
+ytick.major.size    : 3
+xtick.minor.size    : 1.5
+ytick.minor.size    : 1.5
+xtick.major.width   : 0.6
+ytick.major.width   : 0.6
+xtick.color         : black
+ytick.color         : black
+
+lines.linewidth     : 1.2
+lines.markersize    : 4
+lines.markeredgewidth : 0.5
+
+patch.linewidth     : 0.5
+patch.edgecolor     : black
+hatch.linewidth     : 0.5
+hatch.color         : black
+
+errorbar.capsize    : 2
+
+legend.frameon      : True
+legend.framealpha   : 1.0
+legend.edgecolor    : black
+legend.fancybox     : False
+legend.borderpad    : 0.3
+legend.handlelength : 1.8
+legend.handletextpad: 0.4
+legend.columnspacing: 0.9
+legend.labelspacing : 0.25
+
+figure.dpi          : 150
+savefig.dpi         : 300
+savefig.bbox        : tight
+savefig.pad_inches  : 0.02
+pdf.fonttype        : 42
+ps.fonttype         : 42

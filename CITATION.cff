@@ -1,0 +1,23 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite it as below."
+title: "Seeing Sooner: Queue-Aware Speculative Action Execution in Edge-Cloud Collaboration for AI Glasses"
+type: software
+license: MIT
+repository-code: "https://github.com/fangzr/QueueSpec"
+authors:
+  - family-names: Fang
+    given-names: Zhengru
+  - family-names: Zhu
+    given-names: Xuanrui
+  - family-names: Ma
+    given-names: Yanan
+  - family-names: Zhao
+    given-names: Enqi
+  - family-names: Bian
+    given-names: Chenghong
+  - family-names: Sun
+    given-names: Yuanliang
+  - family-names: Fang
+    given-names: Yuguang
+  - family-names: Zhang
+    given-names: Jun

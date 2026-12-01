@@ -1,0 +1,7 @@
+# Edge tools, agent tracing and the live runtime (GPU recommended). KataGo is built separately, see README.
+-r requirements.txt
+torch>=2.5
+ultralytics>=8.3
+transformers>=4.45
+opencv-python>=4.9
+pillow>=10.0

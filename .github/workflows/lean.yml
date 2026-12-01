@@ -1,0 +1,21 @@
+name: Lean proofs
+on:
+  push:
+    paths: ["proofs/lean/**", ".github/workflows/lean.yml"]
+  pull_request:
+    paths: ["proofs/lean/**"]
+  workflow_dispatch:
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: leanprover/lean-action@v1
+        with:
+          lake-package-directory: proofs/lean
+      - name: Axiom audit
+        working-directory: proofs/lean
+        run: |
+          lake env lean -DwarningAsError=true Audit.lean | tee audit.txt
+          test "$(grep -c 'depends on axioms' audit.txt)" -eq 62
+          ! grep -v 'depends on axioms: \[propext, Classical.choice, Quot.sound\]' audit.txt

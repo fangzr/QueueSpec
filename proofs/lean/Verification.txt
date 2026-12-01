@@ -1,0 +1,76 @@
+QueueSpec proof verification
+
+Host: x86_64 Linux (5.15.0-181-generic), clean directory, prebuilt mathlib from lake exe cache get
+mathlib: c44e0c8ee63ca166450922a373c7409c5d26b00b
+Lean (version 4.19.0, x86_64-unknown-linux-gnu, commit 6caaee842e94, Release)
+
+> lake build
+✔ [2419/2420] Built QueueSpec
+Build completed successfully.
+
+> lake env lean -DwarningAsError=true Audit.lean
+'QueueSpec.Timing.exact_overlap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QueueSpec.Timing.overlap_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QueueSpec.Timing.mean_overlap_le_hit_credit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QueueSpec.Admission.score_affine' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QueueSpec.Admission.threshold_ratio' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QueueSpec.Admission.threshold_both_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QueueSpec.Admission.score_pos_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QueueSpec.Admission.score_at_threshold' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QueueSpec.Admission.threshold_le_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QueueSpec.Admission.antitone_credit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QueueSpec.Admission.monotone_loss' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QueueSpec.Admission.twohop_credit_decomposition' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QueueSpec.Admission.launch_after_close' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QueueSpec.Admission.launch_antitone_window' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QueueSpec.Admission.launch_monotone_delay' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QueueSpec.Admission.launch_monotone_load' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QueueSpec.Admission.calibration_lipschitz' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QueueSpec.Admission.calibration_margin' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QueueSpec.Cloud.price_mono' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QueueSpec.Cloud.threshold_mono_load' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QueueSpec.Cloud.price_diverges' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QueueSpec.Cloud.threshold_tends_to_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QueueSpec.Prefix.prefixCost_eq_neg_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QueueSpec.Prefix.lastPositiveWidth_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QueueSpec.Prefix.width_zero_of_nonpositive' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QueueSpec.Prefix.positive_iff_before' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QueueSpec.Prefix.prefix_unimodal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QueueSpec.Prefix.smallest_optimal_prefix' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QueueSpec.Prices.coupled_gap_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QueueSpec.Prices.coupled_gap_path' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QueueSpec.Prices.idle_triangle' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QueueSpec.Prices.mean_busy_size' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QueueSpec.Prices.poisson_mean_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QueueSpec.Prices.marked_wait_formula' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QueueSpec.Prices.edge_price' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QueueSpec.Prices.pk_from_stationary_means' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QueueSpec.Prices.pk_derivative' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QueueSpec.Prices.cloud_price' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QueueSpec.Display.verifiedStep_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QueueSpec.Display.routedReply_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QueueSpec.Display.trace_law' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QueueSpec.Display.diagonal_coupling' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QueueSpec.Display.eventual_answer_mass' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QueueSpec.Display.deterministic_trace' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QueueSpec.ServiceTails.offered_work_at_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QueueSpec.ServiceTails.full_input_ae' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QueueSpec.ServiceTails.one_job_sublinear' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QueueSpec.ServiceTails.uniform_on_linear_prefix' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QueueSpec.ServiceTails.iid_prefix_ae' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QueueSpec.ServiceTails.finite_menu_ae' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QueueSpec.ServiceTails.growing_jobs_violate_prefix' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QueueSpec.Stability.many_jobs_of_large_work' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QueueSpec.Stability.input_bound_from_full_demands' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QueueSpec.Stability.busy_interval_service' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QueueSpec.Stability.service_in_fluid_limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QueueSpec.Stability.eventually_waiting_on_compact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QueueSpec.Stability.service_at_busy_endpoints' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QueueSpec.Stability.initial_clearance_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QueueSpec.Stability.common_deadline_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QueueSpec.Stability.drained_after' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QueueSpec.Stability.drains_from_priority_paths' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QueueSpec.Stability.initial_residual_can_delay_drain' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+> grep -nE "\bsorry\b|^axiom|\badmit\b" *.lean
+(no matches)
