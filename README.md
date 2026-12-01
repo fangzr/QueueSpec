@@ -2,7 +2,7 @@
 
 <h1><img src="docs/assets/queuespec_icon.png" height="64" align="absmiddle" alt="QueueSpec icon">&nbsp;QueueSpec</h1>
 
-**Seeing Sooner: Queue-Aware Speculative Action Execution in Edge-Cloud Collaboration for AI Glasses**
+**Seeing Sooner: Speculative Action Execution in Edge-Cloud Collaboration for AI Glasses**
 
 <p>
   <img src="docs/assets/logo_hkust.png" height="48" alt="HKUST">&nbsp;&nbsp;
@@ -179,7 +179,7 @@ lake env lean -DwarningAsError=true Audit.lean   # prints the axioms of every th
 
 ```bibtex
 @misc{fang2026queuespec,
-  title        = {Seeing Sooner: Queue-Aware Speculative Action Execution in Edge-Cloud Collaboration for {AI} Glasses},
+  title        = {Seeing Sooner: Speculative Action Execution in Edge-Cloud Collaboration for {AI} Glasses},
   author       = {Fang, Zhengru and Zhu, Xuanrui and Ma, Yanan and Zhao, Enqi and Bian, Chenghong and Sun, Yuanliang
                   and Fang, Yuguang and Zhang, Jun},
   year         = {2026},
