@@ -21,14 +21,14 @@ authors:
     given-names: Yuguang
   - family-names: Zhang
     given-names: Jun
-doi: "10.13140/RG.2.2.23559.43681"
+doi: "10.13140/RG.2.2.17687.41129"
 preferred-citation:
   type: article
   title: "Seeing Sooner: Speculative Action Execution in Edge-Cloud Collaboration for AI Glasses"
   year: 2026
   notes: "Preprint"
-  doi: "10.13140/RG.2.2.23559.43681"
-  url: "https://doi.org/10.13140/RG.2.2.23559.43681"
+  doi: "10.13140/RG.2.2.17687.41129"
+  url: "https://doi.org/10.13140/RG.2.2.17687.41129"
   authors:
     - family-names: Fang
       given-names: Zhengru

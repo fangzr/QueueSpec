@@ -11,8 +11,8 @@
   <img src="docs/assets/logo_rayneo.png" height="48" alt="RayNeo">
 </p>
 
-[![Paper](https://img.shields.io/badge/Paper-Preprint-b31b1b)](https://doi.org/10.13140/RG.2.2.23559.43681)
-[![DOI](https://img.shields.io/badge/DOI-10.13140%2FRG.2.2.23559.43681-blue)](https://doi.org/10.13140/RG.2.2.23559.43681)
+[![Paper](https://img.shields.io/badge/Paper-Preprint-b31b1b)](https://doi.org/10.13140/RG.2.2.17687.41129)
+[![DOI](https://img.shields.io/badge/DOI-10.13140%2FRG.2.2.17687.41129-blue)](https://doi.org/10.13140/RG.2.2.17687.41129)
 [![Lean proofs](https://github.com/fangzr/QueueSpec/actions/workflows/lean.yml/badge.svg)](https://github.com/fangzr/QueueSpec/actions/workflows/lean.yml)
 [![Smoke test](https://github.com/fangzr/QueueSpec/actions/workflows/smoke.yml/badge.svg)](https://github.com/fangzr/QueueSpec/actions/workflows/smoke.yml)
 [![Lean 4.19](https://img.shields.io/badge/Lean-4.19.0%20%2B%20mathlib-blue)](proofs/lean)
@@ -181,7 +181,7 @@ lake env lean -DwarningAsError=true Audit.lean   # prints the axioms of every th
 
 Z. Fang†, X. Zhu†, Y. Ma, E. Zhao, C. Bian, Y. Sun, Y. Fang, J. Zhang, "Seeing Sooner: Speculative Action Execution
 in Edge-Cloud Collaboration for AI Glasses", 2026 (Preprint).
-[[PDF]](https://doi.org/10.13140/RG.2.2.23559.43681)
+[[PDF]](https://doi.org/10.13140/RG.2.2.17687.41129)
 [[Code]](https://github.com/fangzr/QueueSpec)
 [[Lean Proofs]](https://github.com/fangzr/QueueSpec/tree/main/proofs/lean)
 
@@ -194,8 +194,8 @@ in Edge-Cloud Collaboration for AI Glasses", 2026 (Preprint).
             and Fang, Yuguang and Zhang, Jun},
   year   = {2026},
   note   = {Preprint},
-  doi    = {10.13140/RG.2.2.23559.43681},
-  url    = {https://doi.org/10.13140/RG.2.2.23559.43681}
+  doi    = {10.13140/RG.2.2.17687.41129},
+  url    = {https://doi.org/10.13140/RG.2.2.17687.41129}
 }
 ```
 
